@@ -4,7 +4,7 @@ End-to-end 2D CAD-to-3D Structural BIM modeling, scheduling, RC joint detailing,
 
 ## Quick Access Links
 - **[10-Page Portfolio PDF (Sheets S-101 to S-108 + Piece B Markup Pickup)](./RaghavKarol_Structural_BIM_Portfolio.pdf)**
-- **[Google Drive Package (Native Revit `.rvt` Models + 3–4 Min Video Walkthrough)](https://drive.google.com/drive/folders/13okVaDSMk-TFsVOdBjfzu-wb3y_wECkf?usp=drive_link)**
+- **[Google Drive Package (Native Revit `.rvt` Models + Video Walkthrough)](https://drive.google.com/drive/folders/13okVaDSMk-TFsVOdBjfzu-wb3y_wECkf?usp=drive_link)**
 
 ## Model & Drawing Previews
 | 3D Structural Isometric (`S-108`) | Foundation Plan & Notes (`S-101`) |
