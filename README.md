@@ -3,7 +3,7 @@
 End-to-end 2D CAD-to-3D Structural BIM modeling, scheduling, RC joint detailing, and red-line coordination package developed in **Autodesk Revit 2026.5** and **LibreCAD**.
 
 ## Quick Access Links
-- **[10-Page Portfolio PDF (Sheets S-101 to S-108 + Piece B Markup Pickup)](./RaghavKarol_Structural_BIM_Portfolio.pdf)**
+- **[10-Page Portfolio PDF (Sheets S-101 to S-108 + Piece B Markup Pickup)](./Raghav_Karol_Portfolio_RC_Building.pdf)**
 - **[Google Drive Package (Native Revit `.rvt` Models + Video Walkthrough)](https://drive.google.com/drive/folders/13okVaDSMk-TFsVOdBjfzu-wb3y_wECkf?usp=drive_link)**
 
 ## Model & Drawing Previews
